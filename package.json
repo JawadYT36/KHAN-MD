@@ -1,3 +1,4 @@
+
 {
   "name": "KHAN-MD",
   "version": "15.0.0",
@@ -10,7 +11,7 @@
     "restart": "pm2 restart KHAN-MD"
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "github:WhiskeySockets/Baileys",
+    "baileys": "7.2.0",
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "@vitalets/google-translate-api": "^9.2.1",
     "pino": "^9.7.0",
